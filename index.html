@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mimom Fruits - Toko Buah Segar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+    }
+
+    header {
+      background: rgba(56, 142, 60, 0.9);
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      backdrop-filter: blur(5px);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #FFD54F;
+    }
+
+    .hero {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1576402187878-974f5e37a404') no-repeat center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(56, 142, 60, 0.5);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h2 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      padding: 14px 30px;
+      background: #FFB300;
+      color: white;
+      font-weight: bold;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #FFA000;
+    }
+
+    section {
+      padding: 80px 50px;
+      text-align: center;
+    }
+
+    section h3 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      color: #388E3C;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .card h4 {
+      position: absolute;
+      bottom: 15px;
+      left: 20px;
+      background: rgba(56, 142, 60, 0.8);
+      color: white;
+      padding: 8px 15px;
+      border-radius: 10px;
+      font-size: 1.1rem;
+    }
+
+    #tentang {
+      background: url('https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2') no-repeat center/cover;
+      color: white;
+      padding: 100px 50px;
+      position: relative;
+    }
+
+    #tentang::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+
+    #tentang p, #tentang h3 {
+      position: relative;
+      z-index: 1;
+    }
+
+    footer {
+      background: linear-gradient(135deg, #388E3C, #2e7d32);
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    footer p {
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mimom Fruits</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Segar, Sehat, Alami</h2>
+      <p>Buah pilihan terbaik langsung dari kebun ke meja Anda bersama Mimom Fruits</p>
+      <a href="#produk" class="btn">Lihat Produk</a>
+    </div>
+  </section>
+
+  <section id="produk">
+    <h3>Produk Kami</h3>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1576402187878-974f5e37a404" alt="Apel">
+        <h4>Apel Segar</h4>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce" alt="Pisang">
+        <h4>Pisang Manis</h4>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1610440048185-ccf65ac49c53" alt="Semangka">
+        <h4>Semangka Merah</h4>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2" alt="Jeruk">
+        <h4>Jeruk Segar</h4>
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang">
+    <h3>Tentang Kami</h3>
+    <p><strong>Mimom Fruits</strong> adalah toko buah segar yang berkomitmen menyediakan buah terbaik dengan kualitas premium. Kami percaya bahwa kesehatan dimulai dari makanan yang alami dan segar.</p>
+  </section>
+
+  <section id="kontak">
+    <h3>Kontak Kami</h3>
+    <p>Email: mimomfruits@gmail.com | Telp: +62 812 3456 7890</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Mimom Fruits. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', function() {
+      const header = document.querySelector('header');
+      if (window.scrollY > 50) {
+        header.style.background = 'rgba(46, 125, 50, 0.95)';
+      } else {
+        header.style.background = 'rgba(56, 142, 60, 0.9)';
+      }
+    });
+  </script>
+</body>
+</html>
